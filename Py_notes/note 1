@@ -1,0 +1,18 @@
+setiap project kene buat under virtual environment berbeza.: sbb utk different project maybe perlukan different version of extention or software and plug in.
+
+maksudnya, project rent4u kene virtual lain dan sebagainya. 
+sebelumtu kene buat folder kat mana2, juan buat di desktop dgn name classpython:
+
+code nak create and run ade dua :
+python3 -m venv classpython
+source classpython/bin/activate
+
+maksudnya selesai. project juan dah dlm virtua environment sendiri. kalau nka ade project lain kene buat semula from create new folder dan virtual environment semula
+
+
+rujuk ni utk semua syntax python "https://www.w3schools.com/python/python_syntax.asp"
+
+
+loop:
+for loop- we already know the condition in future
+while- we dont know the condition until it met
